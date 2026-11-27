@@ -15,4 +15,7 @@ Chaque session ajoute une entrée en haut : ce qui a été fait, ce qui reste, l
 
 **Équilibrage provisoire** : épines limitées au corps à corps (D06) — sans cela, le Rôdeur gagnait 5 % de ses runs.
 
+**Vercel** : projet `bagabond` créé et relié au dépôt GitHub ; prévisualisations automatiques par branche ;
+déploiement automatique de `main` (production) désactivé dans `vercel.json` en attendant l'accord du GD.
+
 **À faire ensuite** : réponses du GD aux décisions D00–D14 ; projet Vercel (après D13) ; jalon 1 de la roadmap.

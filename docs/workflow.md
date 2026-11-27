@@ -12,8 +12,11 @@ dans le build → tests e2e (Chromium) → simulation d'équilibrage (rapport en
 ## Prévisualisations
 - **Page de playtest privée** (immédiate, gratuite) : `pnpm build:artifact` produit un fichier unique publié comme page
   privée claude.ai ; le GD reçoit le lien. Lien actuel : https://claude.ai/artifact/FneHoWFUMjfJBmum4LWc2f
-- **Vercel** (D13, en attente de validation) : chaque branche poussée obtient une URL de prévisualisation.
-  La production (`main` → domaine principal) n'est activée qu'avec l'accord du GD.
+- **Vercel** (projet `bagabond`, relié au dépôt GitHub) : chaque branche poussée (hors `main`) obtient
+  automatiquement une URL de prévisualisation, protégée par la connexion Vercel du GD.
+  Le déploiement automatique de `main` est **désactivé** dans `vercel.json` (`git.deploymentEnabled.main: false`) :
+  fusionner dans `main` ne met donc rien en production. La production se fait uniquement sur accord explicite du GD
+  (`vercel deploy --prod`, ou réactivation du déploiement automatique de `main` si le GD le décide).
 
 ## Versions
 - Numérotation `MAJEUR.MINEUR.CORRECTIF` (0.x tant que le jeu est en construction).
