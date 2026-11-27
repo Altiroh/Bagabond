@@ -11,7 +11,7 @@ dans le build → tests e2e (Chromium) → simulation d'équilibrage (rapport en
 
 ## Prévisualisations
 - **Page de playtest privée** (immédiate, gratuite) : `pnpm build:artifact` produit un fichier unique publié comme page
-  privée claude.ai ; le GD reçoit le lien.
+  privée claude.ai ; le GD reçoit le lien. Lien actuel : https://claude.ai/artifact/FneHoWFUMjfJBmum4LWc2f
 - **Vercel** (D13, en attente de validation) : chaque branche poussée obtient une URL de prévisualisation.
   La production (`main` → domaine principal) n'est activée qu'avec l'accord du GD.
 

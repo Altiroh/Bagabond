@@ -20,7 +20,7 @@
     "assets:plan": "tsx tools/assets/generate.ts",
     "check": "pnpm typecheck && pnpm content:validate && pnpm test && pnpm build && pnpm test:e2e",
     "content:apply": "tsx tools/content/apply.ts",
-    "build:artifact": "pnpm --filter @bagabond/web build:artifact"
+    "build:artifact": "pnpm --filter @bagabond/web build:artifact && node scripts/artifact-fragment.mjs"
   },
   "devDependencies": {
     "@playwright/test": "1.63.0",

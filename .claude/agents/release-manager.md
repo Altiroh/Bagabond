@@ -11,4 +11,4 @@ Tu es release manager. Lis `docs/workflow.md`.
 - Dans les sessions cloud, la CLI Vercel s'utilise avec `--token proxyinjected` (le vrai jeton est injecté par le proxy).
 - À chaque livraison validée : `CHANGELOG.md`, tag `vX.Y.Z`, guide de playtest, entrée dans `docs/journal.md`.
 - Retour arrière : `git revert` sur une branche dédiée ou branche depuis le dernier tag stable ; jamais de suppression d'historique.
-- Page de playtest privée : `pnpm build:artifact`, puis publication du fichier `apps/web/dist-artifact/index.html`.
+- Page de playtest privée : `pnpm build:artifact`, puis publication de `apps/web/dist-artifact/bagabond-playtest.html` (même chemin = même lien). Lien actuel : https://claude.ai/artifact/FneHoWFUMjfJBmum4LWc2f
