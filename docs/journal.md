@@ -18,4 +18,9 @@ Chaque session ajoute une entrée en haut : ce qui a été fait, ce qui reste, l
 **Vercel** : projet `bagabond` créé et relié au dépôt GitHub ; prévisualisations automatiques par branche ;
 déploiement automatique de `main` (production) désactivé dans `vercel.json` en attendant l'accord du GD.
 
+**Incident Vercel** : à la création du projet, Vercel a automatiquement promu le tout premier déploiement
+(branche `claude/fondations-v0.1`, commit cd018a7) en « production » (alias bagabond-seven.vercel.app), car le projet
+n'en avait aucune. Ce déploiement reste protégé par l'authentification Vercel (non public). Signalé au GD ; conservé
+en attendant sa décision (le supprimer ferait promouvoir le prochain déploiement de la même manière).
+
 **À faire ensuite** : réponses du GD aux décisions D00–D14 ; projet Vercel (après D13) ; jalon 1 de la roadmap.
