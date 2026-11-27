@@ -1,0 +1,136 @@
+[
+  {
+    "id": "wooden_sword", "name": "Épée en bois", "icon": "🗡️", "rarity": "common", "price": 3,
+    "description": "Toutes les 2 s : 4 dégâts (90 % de précision).",
+    "shape": [[0, 0], [0, 1]], "tags": ["weapon", "melee"],
+    "triggers": [{ "on": "cooldown", "cooldown": 2, "effects": [{ "type": "damage", "amount": 4, "accuracy": 0.9 }] }],
+    "synergies": [{ "withTag": "sharpener", "damageBonus": 1, "description": "+1 dégât si adjacente à une pierre à aiguiser" }]
+  },
+  {
+    "id": "dagger", "name": "Dague", "icon": "🔪", "rarity": "common", "price": 3,
+    "description": "Toutes les 1,2 s : 2 dégâts (95 %).",
+    "shape": [[0, 0]], "tags": ["weapon", "melee"],
+    "triggers": [{ "on": "cooldown", "cooldown": 1.2, "effects": [{ "type": "damage", "amount": 2, "accuracy": 0.95 }] }],
+    "synergies": [{ "withTag": "sharpener", "damageBonus": 1, "description": "+1 dégât si adjacente à une pierre à aiguiser" }]
+  },
+  {
+    "id": "short_bow", "name": "Arc court", "icon": "🏹", "rarity": "common", "price": 4,
+    "description": "Toutes les 1,8 s : 5 dégâts (85 %).",
+    "shape": [[0, 0], [0, 1], [0, 2]], "tags": ["weapon", "ranged"], "classes": ["ranger"],
+    "triggers": [{ "on": "cooldown", "cooldown": 1.8, "effects": [{ "type": "damage", "amount": 5, "accuracy": 0.85 }] }],
+    "synergies": [{ "withTag": "quiver", "cooldownReduction": 0.2, "description": "-20 % de temps de recharge si adjacent à un carquois" }]
+  },
+  {
+    "id": "poison_vial", "name": "Fiole de poison", "icon": "🧪", "rarity": "common", "price": 3,
+    "description": "Toutes les 3 s : applique 1 poison.",
+    "shape": [[0, 0]], "tags": ["potion", "poison"],
+    "triggers": [{ "on": "cooldown", "cooldown": 3, "effects": [{ "type": "poison", "stacks": 1 }] }]
+  },
+  {
+    "id": "wooden_shield", "name": "Bouclier en bois", "icon": "🛡️", "rarity": "common", "price": 4,
+    "description": "Début de combat : 8 d'armure. Toutes les 4 s : 3 d'armure.",
+    "shape": [[0, 0], [1, 0], [0, 1], [1, 1]], "tags": ["armor", "shield"],
+    "triggers": [
+      { "on": "battleStart", "effects": [{ "type": "block", "amount": 8 }] },
+      { "on": "cooldown", "cooldown": 4, "effects": [{ "type": "block", "amount": 3 }] }
+    ]
+  },
+  {
+    "id": "leather_armor", "name": "Armure de cuir", "icon": "🦺", "rarity": "common", "price": 4,
+    "description": "Début de combat : 14 d'armure.",
+    "shape": [[0, 0], [1, 0], [0, 1], [1, 1]], "tags": ["armor"],
+    "triggers": [{ "on": "battleStart", "effects": [{ "type": "block", "amount": 14 }] }]
+  },
+  {
+    "id": "bread", "name": "Miche de pain", "icon": "🍞", "rarity": "common", "price": 2,
+    "description": "Toutes les 4 s : soigne 3.",
+    "shape": [[0, 0]], "tags": ["food"],
+    "triggers": [{ "on": "cooldown", "cooldown": 4, "effects": [{ "type": "heal", "amount": 3 }] }]
+  },
+  {
+    "id": "whetstone", "name": "Pierre à aiguiser", "icon": "🪨", "rarity": "common", "price": 2,
+    "description": "Aucun effet seule. Renforce les armes adjacentes.",
+    "shape": [[0, 0]], "tags": ["sharpener", "tool"]
+  },
+  {
+    "id": "quiver", "name": "Carquois", "icon": "🎯", "rarity": "common", "price": 3,
+    "description": "Toutes les 3 s : 2 dégâts. Accélère les arcs adjacents.",
+    "shape": [[0, 0], [0, 1]], "tags": ["quiver", "tool"], "classes": ["ranger"],
+    "triggers": [{ "on": "cooldown", "cooldown": 3, "effects": [{ "type": "damage", "amount": 2 }] }]
+  },
+  {
+    "id": "iron_sword", "name": "Épée en fer", "icon": "⚔️", "rarity": "rare", "price": 7,
+    "description": "Toutes les 2,2 s : 9 dégâts (90 %).",
+    "shape": [[0, 0], [0, 1], [0, 2]], "tags": ["weapon", "melee"],
+    "triggers": [{ "on": "cooldown", "cooldown": 2.2, "effects": [{ "type": "damage", "amount": 9, "accuracy": 0.9 }] }],
+    "synergies": [{ "withTag": "sharpener", "damageBonus": 2, "description": "+2 dégâts si adjacente à une pierre à aiguiser" }]
+  },
+  {
+    "id": "spiked_shield", "name": "Bouclier à pointes", "icon": "🔰", "rarity": "rare", "price": 7,
+    "description": "Début de combat : 10 d'armure et 2 épines (renvoie 2 dégâts à chaque coup reçu).",
+    "shape": [[0, 0], [1, 0], [0, 1], [1, 1]], "tags": ["armor", "shield"],
+    "triggers": [{ "on": "battleStart", "effects": [{ "type": "block", "amount": 10 }, { "type": "thorns", "amount": 2 }] }]
+  },
+  {
+    "id": "healing_potion", "name": "Potion de soin", "icon": "🧴", "rarity": "rare", "price": 5,
+    "description": "Une fois sous 40 % des PV : soigne 20.",
+    "shape": [[0, 0]], "tags": ["potion"],
+    "triggers": [{ "on": "hpBelow", "threshold": 0.4, "effects": [{ "type": "heal", "amount": 20 }] }]
+  },
+  {
+    "id": "longbow", "name": "Arc long", "icon": "🎐", "rarity": "rare", "price": 8,
+    "description": "Toutes les 2,5 s : 12 dégâts (80 %).",
+    "shape": [[0, 0], [0, 1], [0, 2]], "tags": ["weapon", "ranged"], "classes": ["ranger"],
+    "triggers": [{ "on": "cooldown", "cooldown": 2.5, "effects": [{ "type": "damage", "amount": 12, "accuracy": 0.8 }] }],
+    "synergies": [{ "withTag": "quiver", "cooldownReduction": 0.2, "description": "-20 % de temps de recharge si adjacent à un carquois" }]
+  },
+  {
+    "id": "venom_flask", "name": "Flacon de venin", "icon": "☠️", "rarity": "rare", "price": 7,
+    "description": "Toutes les 2,5 s : applique 2 poison.",
+    "shape": [[0, 0], [0, 1]], "tags": ["potion", "poison"], "classes": ["alchemist"],
+    "triggers": [{ "on": "cooldown", "cooldown": 2.5, "effects": [{ "type": "poison", "stacks": 2 }] }]
+  },
+  {
+    "id": "war_axe", "name": "Hache de guerre", "icon": "🪓", "rarity": "epic", "price": 12,
+    "description": "Toutes les 2,8 s : 18 dégâts (85 %).",
+    "shape": [[0, 0], [1, 0], [0, 1], [0, 2]], "tags": ["weapon", "melee"], "classes": ["warrior"],
+    "triggers": [{ "on": "cooldown", "cooldown": 2.8, "effects": [{ "type": "damage", "amount": 18, "accuracy": 0.85 }] }],
+    "synergies": [{ "withTag": "sharpener", "damageBonus": 3, "description": "+3 dégâts si adjacente à une pierre à aiguiser" }]
+  },
+  {
+    "id": "vampire_fang", "name": "Croc de vampire", "icon": "🦷", "rarity": "epic", "price": 11,
+    "description": "Toutes les 1,5 s : 4 dégâts et soigne 2.",
+    "shape": [[0, 0], [0, 1]], "tags": ["weapon", "melee"],
+    "triggers": [{ "on": "cooldown", "cooldown": 1.5, "effects": [{ "type": "damage", "amount": 4, "accuracy": 0.95 }, { "type": "heal", "amount": 2 }] }]
+  },
+  {
+    "id": "plague_tome", "name": "Grimoire de la peste", "icon": "📕", "rarity": "epic", "price": 12,
+    "description": "Toutes les 3,5 s : applique 4 poison.",
+    "shape": [[0, 0], [1, 0], [0, 1], [1, 1]], "tags": ["magic", "poison"], "classes": ["alchemist"],
+    "triggers": [{ "on": "cooldown", "cooldown": 3.5, "effects": [{ "type": "poison", "stacks": 4 }] }]
+  },
+  {
+    "id": "phoenix_feather", "name": "Plume de phénix", "icon": "🪶", "rarity": "legendary", "price": 18,
+    "description": "Une fois sous 25 % des PV : soigne 40 et donne 20 d'armure.",
+    "shape": [[0, 0]], "tags": ["magic"],
+    "triggers": [{ "on": "hpBelow", "threshold": 0.25, "effects": [{ "type": "heal", "amount": 40 }, { "type": "block", "amount": 20 }] }]
+  },
+  {
+    "id": "honed_sword", "name": "Lame affûtée", "icon": "🔱", "rarity": "epic", "price": 12, "shopExcluded": true,
+    "description": "Recette. Toutes les 2 s : 14 dégâts (95 %).",
+    "shape": [[0, 0], [0, 1], [0, 2]], "tags": ["weapon", "melee"],
+    "triggers": [{ "on": "cooldown", "cooldown": 2, "effects": [{ "type": "damage", "amount": 14, "accuracy": 0.95 }] }]
+  },
+  {
+    "id": "feast", "name": "Festin", "icon": "🍗", "rarity": "rare", "price": 6, "shopExcluded": true,
+    "description": "Recette. Toutes les 3 s : soigne 6.",
+    "shape": [[0, 0], [1, 0]], "tags": ["food"],
+    "triggers": [{ "on": "cooldown", "cooldown": 3, "effects": [{ "type": "heal", "amount": 6 }] }]
+  },
+  {
+    "id": "toxic_brew", "name": "Décoction toxique", "icon": "🫧", "rarity": "rare", "price": 7, "shopExcluded": true,
+    "description": "Recette. Toutes les 2 s : applique 2 poison.",
+    "shape": [[0, 0], [0, 1]], "tags": ["potion", "poison"],
+    "triggers": [{ "on": "cooldown", "cooldown": 2, "effects": [{ "type": "poison", "stacks": 2 }] }]
+  }
+]

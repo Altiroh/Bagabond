@@ -1,0 +1,5 @@
+[
+  { "id": "recipe_honed_sword", "inputs": ["iron_sword", "whetstone"], "output": "honed_sword", "requiresAdjacency": true },
+  { "id": "recipe_feast", "inputs": ["bread", "bread"], "output": "feast", "requiresAdjacency": false },
+  { "id": "recipe_toxic_brew", "inputs": ["poison_vial", "poison_vial"], "output": "toxic_brew", "requiresAdjacency": false }
+]

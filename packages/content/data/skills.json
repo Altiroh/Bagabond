@@ -1,0 +1,30 @@
+[
+  {
+    "id": "second_wind",
+    "name": "Second souffle",
+    "description": "Une fois sous 50 % des PV : soigne 12 et donne 6 d'armure.",
+    "icon": "💨",
+    "triggers": [{ "on": "hpBelow", "threshold": 0.5, "effects": [{ "type": "heal", "amount": 12 }, { "type": "block", "amount": 6 }] }]
+  },
+  {
+    "id": "keen_eye",
+    "name": "Œil de lynx",
+    "description": "Toutes les 2,5 s : tire une flèche infaillible de 2 dégâts.",
+    "icon": "👁️",
+    "triggers": [{ "on": "cooldown", "cooldown": 2.5, "effects": [{ "type": "damage", "amount": 2 }] }]
+  },
+  {
+    "id": "toxic_aura",
+    "name": "Aura toxique",
+    "description": "Toutes les 5 s : applique 1 poison.",
+    "icon": "☁️",
+    "triggers": [{ "on": "cooldown", "cooldown": 5, "effects": [{ "type": "poison", "stacks": 1 }] }]
+  },
+  {
+    "id": "enrage",
+    "name": "Rage",
+    "description": "Une fois sous 50 % des PV : gagne 15 d'armure.",
+    "icon": "😡",
+    "triggers": [{ "on": "hpBelow", "threshold": 0.5, "effects": [{ "type": "block", "amount": 15 }] }]
+  }
+]

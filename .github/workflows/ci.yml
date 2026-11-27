@@ -1,0 +1,47 @@
+name: CI
+
+on:
+  push:
+    branches: ["**"]
+  pull_request:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - name: Types
+        run: pnpm typecheck
+      - name: Contenu
+        run: pnpm content:validate
+      - name: Tests unitaires
+        run: pnpm test
+      - name: Build
+        run: pnpm build
+      - name: Aucun secret dans le build
+        run: node scripts/check-bundle.mjs apps/web/dist
+      - name: Navigateur de test
+        run: pnpm exec playwright install --with-deps chromium
+      - name: Tests de bout en bout
+        run: pnpm test:e2e
+      - name: Simulation d'équilibrage
+        run: pnpm sim -- --runs 300
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rapports
+          path: |
+            reports/balance/latest.md
+            playwright-report/
+          retention-days: 14

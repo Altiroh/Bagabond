@@ -1,0 +1,11 @@
+[
+  { "id": "rat_swarm", "name": "Nuée de rats", "icon": "🐀", "tier": 1, "hp": 28, "items": ["dagger"], "goldReward": 1 },
+  { "id": "slime", "name": "Gelée verte", "icon": "🟢", "tier": 1, "hp": 38, "items": ["poison_vial"], "goldReward": 1 },
+  { "id": "goblin", "name": "Gobelin", "icon": "👺", "tier": 2, "hp": 50, "items": ["wooden_sword", "wooden_shield"], "goldReward": 2 },
+  { "id": "bandit", "name": "Bandit", "icon": "🥷", "tier": 2, "hp": 45, "items": ["dagger", "dagger", "bread"], "goldReward": 2 },
+  { "id": "orc", "name": "Orc", "icon": "👹", "tier": 3, "hp": 80, "items": ["iron_sword", "wooden_shield"], "goldReward": 3 },
+  { "id": "witch", "name": "Sorcière", "icon": "🧙", "tier": 3, "hp": 65, "items": ["venom_flask", "bread", "healing_potion"], "goldReward": 3 },
+  { "id": "knight", "name": "Chevalier noir", "icon": "🏇", "tier": 4, "hp": 105, "items": ["iron_sword", "spiked_shield", "bread"], "goldReward": 4 },
+  { "id": "wyvern", "name": "Vouivre", "icon": "🦎", "tier": 4, "hp": 95, "items": ["plague_tome", "dagger"], "goldReward": 4 },
+  { "id": "goblin_king", "name": "Roi gobelin", "icon": "👑", "tier": 4, "boss": true, "hp": 150, "items": ["war_axe", "spiked_shield", "healing_potion", "bread"], "skills": ["enrage"], "goldReward": 0 }
+]

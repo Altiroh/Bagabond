@@ -1,0 +1,26 @@
+[
+  {
+    "id": "wandering_merchant", "title": "Marchand ambulant", "icon": "🧳",
+    "text": "Un marchand vous propose une miche encore chaude.",
+    "choices": [
+      { "label": "Acheter la miche (−2 or)", "outcomes": [{ "type": "gold", "amount": -2 }, { "type": "item", "itemId": "bread" }] },
+      { "label": "Passer son chemin", "outcomes": [] }
+    ]
+  },
+  {
+    "id": "forgotten_shrine", "title": "Autel oublié", "icon": "⛩️",
+    "text": "Un autel couvert de mousse. Des pièces brillent entre les pierres.",
+    "choices": [
+      { "label": "Prier (+8 PV max)", "outcomes": [{ "type": "maxHp", "amount": 8 }] },
+      { "label": "Piller (+6 or, −4 PV max)", "outcomes": [{ "type": "gold", "amount": 6 }, { "type": "maxHp", "amount": -4 }] }
+    ]
+  },
+  {
+    "id": "campfire", "title": "Feu de camp", "icon": "🔥",
+    "text": "Un feu crépite. Le temps de souffler un peu.",
+    "choices": [
+      { "label": "Se reposer (+1 vie)", "outcomes": [{ "type": "lives", "amount": 1 }] },
+      { "label": "Aiguiser son matériel (gagne une pierre à aiguiser)", "outcomes": [{ "type": "item", "itemId": "whetstone" }] }
+    ]
+  }
+]

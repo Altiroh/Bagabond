@@ -1,0 +1,39 @@
+{
+  "name": "bagabond",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "packageManager": "pnpm@10.28.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "pnpm --filter @bagabond/web dev",
+    "build": "pnpm --filter @bagabond/web build",
+    "preview": "pnpm --filter @bagabond/web preview",
+    "typecheck": "tsc -p packages/content && tsc -p packages/engine && tsc -p apps/web && tsc -p tools",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "playwright test --trace off",
+    "content:validate": "tsx packages/content/scripts/validate.ts",
+    "sim": "tsx tools/sim/run.ts",
+    "assets:plan": "tsx tools/assets/generate.ts",
+    "check": "pnpm typecheck && pnpm content:validate && pnpm test && pnpm build && pnpm test:e2e",
+    "content:apply": "tsx tools/content/apply.ts",
+    "build:artifact": "pnpm --filter @bagabond/web build:artifact"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.63.0",
+    "@types/node": "^22.10.0",
+    "tsx": "^4.23.15",
+    "typescript": "~5.9.3",
+    "vitest": "^3.2.7",
+    "@bagabond/content": "workspace:*",
+    "@bagabond/engine": "workspace:*"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "esbuild"
+    ]
+  }
+}

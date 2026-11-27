@@ -1,0 +1,35 @@
+{
+  "lives": 3,
+  "rounds": [
+    { "enemyTier": 1 },
+    { "enemyTier": 1, "event": true },
+    { "enemyTier": 2 },
+    { "enemyTier": 2 },
+    { "enemyTier": 3, "event": true },
+    { "enemyTier": 3 },
+    { "enemyTier": 4 },
+    { "enemyTier": 4, "boss": true }
+  ],
+  "goldPerRound": 6,
+  "winGoldBonus": 2,
+  "shopSize": 5,
+  "rerollCost": 1,
+  "sellRatio": 0.5,
+  "rarityWeights": [
+    { "common": 85, "rare": 15, "epic": 0, "legendary": 0 },
+    { "common": 80, "rare": 20, "epic": 0, "legendary": 0 },
+    { "common": 65, "rare": 30, "epic": 5, "legendary": 0 },
+    { "common": 55, "rare": 35, "epic": 10, "legendary": 0 },
+    { "common": 45, "rare": 38, "epic": 15, "legendary": 2 },
+    { "common": 35, "rare": 40, "epic": 20, "legendary": 5 },
+    { "common": 30, "rare": 40, "epic": 23, "legendary": 7 },
+    { "common": 25, "rare": 40, "epic": 25, "legendary": 10 }
+  ],
+  "combat": {
+    "tickMs": 100,
+    "maxDurationS": 60,
+    "fatigueStartS": 20,
+    "fatigueDamagePerS": 1,
+    "poisonTickS": 1
+  }
+}

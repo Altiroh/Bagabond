@@ -1,0 +1,35 @@
+[
+  {
+    "id": "warrior",
+    "name": "Guerrier",
+    "description": "Robuste et direct. Se relève quand ses PV tombent sous la moitié.",
+    "icon": "🛡️",
+    "baseHp": 60,
+    "startingGold": 8,
+    "backpack": { "width": 5, "height": 4 },
+    "startingItems": ["wooden_sword"],
+    "skills": ["second_wind"]
+  },
+  {
+    "id": "ranger",
+    "name": "Rôdeur",
+    "description": "Fragile mais précis. Tire régulièrement de petites flèches en plus de ses armes.",
+    "icon": "🏹",
+    "baseHp": 55,
+    "startingGold": 9,
+    "backpack": { "width": 5, "height": 4 },
+    "startingItems": ["short_bow"],
+    "skills": ["keen_eye"]
+  },
+  {
+    "id": "alchemist",
+    "name": "Alchimiste",
+    "description": "Empoisonne lentement ses adversaires. Faible au début, redoutable dans la durée.",
+    "icon": "⚗️",
+    "baseHp": 50,
+    "startingGold": 8,
+    "backpack": { "width": 5, "height": 4 },
+    "startingItems": ["poison_vial"],
+    "skills": ["toxic_aura"]
+  }
+]
